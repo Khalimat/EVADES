@@ -1,6 +1,8 @@
 # EVADES
-This RP provides code and analysis supporting paper "Elucidating the mechanisms of action and evolutionary relationships of phage anti-defence 
-proteins". 
+This repository provides code and analysis supporting the paper
+"Mechanisms of action and evolutionary relationships of phage anti-defence proteins"
+(*Life Science Alliance* 10(1): e202603724, 2026; https://doi.org/10.26508/lsa.202603724).
+See the [top-level README](../README.md) for the full citation.
 
 # Sections
 ## Section 1

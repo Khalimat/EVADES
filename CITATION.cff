@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "EVADES"
+repository-code: "https://github.com/Khalimat/EVADES"
+authors:
+  - family-names: Murtazalieva
+    given-names: Khalimat
+  - family-names: Karatzas
+    given-names: Evangelos
+  - family-names: Yang
+    given-names: Alessio Ling Jie
+  - family-names: Corona
+    given-names: Federico
+  - family-names: Wang
+    given-names: Jiawei
+  - family-names: Typas
+    given-names: Athanasios
+  - family-names: Finn
+    given-names: Robert D.
+preferred-citation:
+  type: article
+  title: "Mechanisms of action and evolutionary relationships of phage anti-defence proteins"
+  authors:
+    - family-names: Murtazalieva
+      given-names: Khalimat
+    - family-names: Karatzas
+      given-names: Evangelos
+    - family-names: Yang
+      given-names: Alessio Ling Jie
+    - family-names: Corona
+      given-names: Federico
+    - family-names: Wang
+      given-names: Jiawei
+    - family-names: Typas
+      given-names: Athanasios
+    - family-names: Finn
+      given-names: Robert D.
+  journal: "Life Science Alliance"
+  year: 2026
+  month: 11
+  volume: 10
+  issue: 1
+  start: e202603724
+  doi: "10.26508/lsa.202603724"
+  url: "https://www.life-science-alliance.org/content/10/1/e202603724"
